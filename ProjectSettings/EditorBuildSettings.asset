@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SplashScene.unity
+    guid: 933e5067380e5e848ab3fe9dad3d9911
+  - enabled: 1
+    path: Assets/Scenes/MainMenuScene.unity
+    guid: 48ce4b40ea89d494096ce293f17a126b
+  - enabled: 1
+    path: Assets/Scenes/Level1_Exploracion.unity
+    guid: 550d205c6b19bfa48b6e7b332e194ec3
+  - enabled: 1
+    path: Assets/Scenes/Level2_ZonaDeFuego.unity
+    guid: dc40315b71052614f9337a89af222e5a
+  - enabled: 1
+    path: Assets/Scenes/Level3_Puzzle.unity
+    guid: 7694b755d60049743a5ae4432c49b7a9
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
