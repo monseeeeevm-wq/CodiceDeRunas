@@ -3,7 +3,7 @@
 Videojuego educativo 2D de fantasía compuesto por tres niveles progresivos desarrollados en **Unity (C#)** con exportación **WebGL** para navegador.
 
 ## Enlace al Build Web
-- **Jugar en navegador (itch.io / GitHub Pages):** `[AGREGAR_ENLACE_AQUI]`
+- **Jugar en navegador (itch.io / GitHub Pages):** https://monseeeeevm-wq.itch.io/codicederunas
 
 ## Narrativa y Estructura
 Eres un aprendiz de mago encargado de restaurar el **Núcleo Rúnico** del bosque antiguo:
